@@ -1,0 +1,6 @@
+{
+  "name": "PizzaHub",
+  "description": "Современный сервис заказа и доставки пиццы в тёмной теме с каталогом, конфигуратором, корзиной, оформлением заказа и личным кабинетом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
